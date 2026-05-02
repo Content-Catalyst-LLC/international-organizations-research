@@ -1,0 +1,12 @@
+source_key,title,institution,year,source_type,url
+un_main_bodies,Main Bodies,United Nations,n.d.,official_institution,https://www.un.org/en/about-us/main-bodies
+world_bank_members,Member Countries,World Bank Group,n.d.,official_institution,https://www.worldbank.org/en/about/leadership/members
+imf_lending,IMF Lending,International Monetary Fund,n.d.,official_institution,https://www.imf.org/en/about/factsheets/imf-lending
+wto_dispute_settlement,Dispute Settlement,World Trade Organization,n.d.,official_institution,https://www.wto.org/english/tratop_e/dispu_e/dispu_e.htm
+unrwa_home,UNRWA,UNRWA,n.d.,official_institution,https://www.unrwa.org/
+g77_about,About the Group of 77,Group of 77,n.d.,official_institution,https://www.g77.org/doc/
+bellingcat_who_we_are,Who We Are,Bellingcat,n.d.,open_source_investigation,https://www.bellingcat.com/about/who-we-are/
+airwars_home,Airwars,Airwars,n.d.,civilian_harm_monitoring,https://airwars.org/
+btselem_home,B’Tselem,B’Tselem,n.d.,human_rights_documentation,https://www.btselem.org/
+alhaq_home,Al-Haq,Al-Haq,n.d.,human_rights_documentation,https://www.alhaq.org/
+icij_about,About ICIJ,International Consortium of Investigative Journalists,n.d.,investigative_journalism,https://www.icij.org/about/
